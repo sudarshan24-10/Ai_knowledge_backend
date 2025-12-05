@@ -1,0 +1,23 @@
+from enum import Enum
+
+class CountryCodeEnum(str, Enum):
+    US = "+1"
+    UK = "+44"
+    INDIA = "+91"
+    CANADA = "+1"
+    AUSTRALIA = "+61"
+    GERMANY = "+49"
+    FRANCE = "+33"
+    UAE = "+971"
+    SINGAPORE = "+65"
+    JAPAN = "+81"
+    SOUTH_KOREA = "+82"
+    BRAZIL = "+55"
+    SOUTH_AFRICA = "+27"
+    MEXICO = "+52"
+    ITALY = "+39"
+    SPAIN = "+34"
+    NETHERLANDS = "+31"
+    SWEDEN = "+46"
+    SWITZERLAND = "+41"
+    CHINA = "+86"

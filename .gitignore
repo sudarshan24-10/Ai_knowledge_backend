@@ -1,0 +1,29 @@
+# Ignore Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Ignore environment file inside server folder
+server/.env
+
+# Ignore the environment folder inside server
+server/.environment/
+
+# Ignore any root-level .env files just in case
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
