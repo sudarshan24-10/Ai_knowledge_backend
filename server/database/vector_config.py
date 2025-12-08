@@ -1,5 +1,5 @@
 from qdrant_client import QdrantClient
-from server.settings import config
+from settings import config
 
 QDRANT_URL = config.get("QDRANT_URL", "http://localhost:6333")
 

@@ -1,5 +1,5 @@
 from motor.motor_asyncio import AsyncIOMotorClient
-from server.settings import config
+from settings import config
 
 MONGO_DB_URL = config.get("MONGO_DB_URL", "mongodb://localhost:27017")
 
